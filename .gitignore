@@ -288,5 +288,8 @@ pyrightconfig.json
 /.idea/modules.xml
 
 courses
-
 downloaded_files/
+download-progress.json
+download.log
+cookies.txt
+*.crdownload
